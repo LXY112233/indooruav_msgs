@@ -14,6 +14,7 @@ add_service_files(
     UavGimbalPitchAngle.srv
     UavLand.srv
     UavTakeoff.srv
+    UavCameraSetVideoResolution.srv
 )
 
 generate_messages()
